@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    
+        <h1>Calculadora</h1>
+        
+        <div id="calculator">
+            <div id="inputs_numbers__container">
+                <label for="inputNumberOne">Número 1</label>
+                <input type="text" id="inputNumberOne" placeholder="0">
+
+                <label for="inputNumberTwo">Número 2</label>
+                <input type="text" id="inputNumberTwo" placeholder="0" >
+            <div id="display__container">
+                <span id="display_result"></span>
+            </div>
+                
+            </div>
+            
+            <div id="buttons">
+                <button class="btn" id="btn-add" onclick="add()">+</button>
+                <button class="btn" id="btn-subtract" onclick="subtract()">-</button>
+                <button class="btn" id="btn-multiply" onclick="multiply()">*</button>
+                <button class="btn" id="btn-divide" onclick="divide()">/</button>
+                <button class="btn" id="btn-clear" onclick="clear()">C</button>
+            </div>
+
+            
+        </div>
+
+        
+    
+    <script src="./js/index.js"></script>
+</body>
+</html>
